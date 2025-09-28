@@ -1,0 +1,10 @@
+# Employee Management System Requirements
+# No external dependencies required - uses only Python standard library
+# Python 3.7+ required for type hints and f-strings
+
+# The following modules are used from the standard library:
+# - sqlite3 (for database operations)
+# - datetime (for date validation)
+# - typing (for type hints)
+# - json (for MCP server responses)
+
